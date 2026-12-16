@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Squircle = superellipse |x|^3.2 + |y|^3.2 = 1 (mimics the One UI icon shape). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path android:fillColor="#FFF57C00" android:pathData="M100.0,50.0L99.9,59.1L99.7,64.0L99.4,68.0L98.9,71.5L98.3,74.6L97.6,77.4L96.7,80.0L95.7,82.4L94.6,84.6L93.3,86.7L91.8,88.5L90.3,90.3L88.5,91.8L86.7,93.3L84.6,94.6L82.4,95.7L80.0,96.7L77.4,97.6L74.6,98.3L71.5,98.9L68.0,99.4L64.0,99.7L59.1,99.9L50.0,100.0L40.9,99.9L36.0,99.7L32.0,99.4L28.5,98.9L25.4,98.3L22.6,97.6L20.0,96.7L17.6,95.7L15.4,94.6L13.3,93.3L11.5,91.8L9.7,90.3L8.2,88.5L6.7,86.7L5.4,84.6L4.3,82.4L3.3,80.0L2.4,77.4L1.7,74.6L1.1,71.5L0.6,68.0L0.3,64.0L0.1,59.1L0.0,50.0L0.1,40.9L0.3,36.0L0.6,32.0L1.1,28.5L1.7,25.4L2.4,22.6L3.3,20.0L4.3,17.6L5.4,15.4L6.7,13.3L8.2,11.5L9.7,9.7L11.5,8.2L13.3,6.7L15.4,5.4L17.6,4.3L20.0,3.3L22.6,2.4L25.4,1.7L28.5,1.1L32.0,0.6L36.0,0.3L40.9,0.1L50.0,0.0L59.1,0.1L64.0,0.3L68.0,0.6L71.5,1.1L74.6,1.7L77.4,2.4L80.0,3.3L82.4,4.3L84.6,5.4L86.7,6.7L88.5,8.2L90.3,9.7L91.8,11.5L93.3,13.3L94.6,15.4L95.7,17.6L96.7,20.0L97.6,22.6L98.3,25.4L98.9,28.5L99.4,32.0L99.7,36.0L99.9,40.9Z" />
+    <group android:scaleX="2.6" android:scaleY="2.6" android:translateX="20.1" android:translateY="18.8">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M13,3L6,13.5h5L10,21l7,-10.5h-5z" />
+    </group>
+</vector>

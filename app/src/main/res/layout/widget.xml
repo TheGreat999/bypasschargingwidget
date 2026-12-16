@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mimics a One UI home-screen app icon: label colour/shadow taken from the launcher. Sizes are
+     larger than the real icon (59dp) because One UI scales widget content by ~0.83 (hsResizeRatio). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/ic_off" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:shadowColor="#34000000"
+        android:shadowRadius="2"
+        android:text="@string/app_name"
+        android:textColor="#252525"
+        android:textSize="14sp" />
+</LinearLayout>
