@@ -37,6 +37,7 @@ The toggle and the read-back run in one root shell command, so the icon always s
 ## Requirements
 
 - A **rooted** Samsung device whose kernel has `batt_slate_mode` (tested on a Galaxy A14, SM-A146B)
+- create a pullrequest or contact me to add your device in the this list if you tested on it
 - Root access through Magisk or another `su` provider
 - Android 8.0 (API 26) or later
 
